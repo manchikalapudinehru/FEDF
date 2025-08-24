@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration_form</title>
+</head>
+
+<body>
+    <center>
+        <!-- Centered Image -->
+        <img src="KL (1).jpeg" height="100" width="80px" alt="Image" style="display: block; margin: 20px auto;">
+
+        <form>
+            <table style="width: 500px; border: 2px solid blue; padding: 10px;" cellspacing="10">
+                <caption>
+                    <h3 style="background-color:blue; color: white; padding: 10px;">
+                        STUDENT REGISTRATION FORM
+                    </h3>
+                </caption>
+
+                <tr>
+                    <td><label>Full Name</label></td>
+                    <td><b>:</b></td>
+                    <td><input type="text" name="name" required></td>
+                </tr>
+
+                <!-- Phone Number Field -->
+                <tr>
+                    <td><label>Phone Number</label></td>
+                    <td><b>:</b></td>
+                    <td><input type="tel" name="phone" pattern="[0-9]{10}" required></td>
+                </tr>
+
+                <tr>
+                    <td><label>Password</label></td>
+                    <td><b>:</b></td>
+                    <td><input type="password" name="pwd" required></td>
+                </tr>
+
+                <tr>
+                    <td><label>Email</label></td>
+                    <td><b>:</b></td>
+                    <td><input type="email" name="email" required></td>
+                </tr>
+
+                <tr>
+                    <td><label>Date of Birth</label></td>
+                    <td><b>:</b></td>
+                    <td><input type="date" name="dob" required></td>
+                </tr>
+
+                <tr>
+                    <td><label>Gender</label></td>
+                    <td><b>:</b></td>
+                    <td>
+                        <fieldset>
+                            <legend>Gender</legend>
+                            <input type="radio" name="gender" value="male"> Male<br>
+                            <input type="radio" name="gender" value="female"> Female<br>
+                            <input type="radio" name="gender" value="other"> Other
+                        </fieldset>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><label>Inter Board Certificate</label></td>
+                    <td><b>:</b></td>
+                    <td><input type="file" name="inter_cert" required></td>
+                </tr>
+
+                <tr>
+                    <td><label>SSC Certificate</label></td>
+                    <td><b>:</b></td>
+                    <td><input type="file" name="ssc_cert" required></td>
+                </tr>
+
+                <tr>
+                    <td><label>Address</label></td>
+                    <td><b>:</b></td>
+                    <td><textarea name="address" rows="5" cols="30" required></textarea></td>
+                </tr>
+
+                <tr>
+                    <td><label>Mode of Stay</label></td>
+                    <td><b>:</b></td>
+                    <td>
+                        <input type="radio" name="stay" value="hostler" required> Hostler<br>
+                        <input type="radio" name="stay" value="day_scholar" required> Day Scholar<br>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><label>Selection of Course</label></td>
+                    <td><b>:</b></td>
+                    <td>
+                        <select name="course" required>
+                            <option value="cse">Computer Science Engineering</option>
+                            <option value="it">Information Technology</option>
+                            <option value="ece">Electronics and Communication Engineering</option>
+                            <option value="eee">Electrical and Electronics Engineering</option>
+                        </select>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="3" style="text-align: center;">
+                        <br>
+                        <input type="reset" value="Reset">
+                        <input type="submit" value="Submit">
+                    </td>
+                </tr>
+
+            </table>
+        </form>
+    </center>
+</body>
+
+</html>

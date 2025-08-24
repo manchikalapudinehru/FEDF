@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* Remove default margins/paddings for everything */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        .navbar {
+            background-color: greenyellow;
+            display: flex;
+            justify-content: space-between;
+        }
+        .navbar ul {
+            display: flex;
+        }            
+        .navbar li {
+            color: grey;
+            list-style-type: none;
+            padding: 10px;
+            cursor: pointer;
+        }
+        .navbar li:hover {
+            background-color: lightgreen;
+        }
+        .form-container {
+            padding: 15px;
+            border: 1px solid #ccc;
+            width: 250px;
+            display: none; /* hide by default */
+        }
+        .form-container input {
+            display: block;
+            width: 100%;
+            margin: 8px 0;
+            padding: 8px;
+        }
+        .form-container button {
+            padding: 8px;
+            width: 100%;
+            background-color: greenyellow;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <ul>
+            <li>Home</li>
+            <li>Contact</li>
+            <li>About</li>
+        </ul>
+        <ul>
+            <li onclick="showform('SignupForm')">Signup</li>
+            <li onclick="showform('LoginForm')">Login</li>
+        </ul>
+    </div>
+
+    <!-- Signup Form -->
+    <div class="form-container" id="SignupForm">
+        <h2>Signup Form</h2>
+        <input type="text" placeholder="Enter User Name">
+        <input type="password" placeholder="Enter Password">
+        <input type="email" placeholder="Enter Email">
+        <button>Signup</button>
+    </div>
+
+    <!-- Login Form -->
+    <div class="form-container" id="LoginForm">
+        <h2>Login Form</h2>
+        <input type="text" placeholder="User Name">
+        <input type="password" placeholder="Password">
+        <button>Login</button>
+    </div>
+
+    <script>
+        function showform(formId){
+            // Hide all forms
+            document.querySelectorAll('.form-container').forEach(form => {
+                form.style.display = 'none';
+            });
+            // Show the selected form
+            document.getElementById(formId).style.display = 'block';
+        }
+    </script>
+</body>
+</html>

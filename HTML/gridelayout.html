@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-rows: auto auto auto;
+            gap: 2px;
+        }
+        .item1 {
+            border: 1px solid #ccc;
+            grid-row-start: 1;
+            grid-column-start: 1;
+            grid-column-end: 4;
+            background-color: #f8b400; /* Warm yellow */
+            height: 10vh;
+        }
+        .item2 {
+            border: 1px solid #ccc;
+            grid-row-start: 2;
+            grid-column-start: 1;
+            grid-column-end: 3;
+            background-color: #ffdd67; /* Light yellow */
+            height: 10vh;
+        }
+        .item3 {
+            border: 1px solid #ccc;
+            grid-row-start: 3;
+            grid-row-end: 5;
+            grid-column-start: 1;
+            grid-column-end: 1;
+            background-color: #4caf50; /* Green */
+            height: 75vh;
+        }
+        .item4 {
+            border: 1px solid #ccc;
+            grid-row-start: 3;
+            grid-row-end: 5;
+            grid-column-start: 2;
+            grid-column-end: 3;
+            background-color: #2196f3; /* Blue */
+        }
+        .item5 {
+            border: 1px solid #ccc;
+            grid-row-start: 2;
+            grid-row-end: 5;
+            grid-column-start: 3;
+            grid-column-end: 4;
+            background-color: #ff5722; /* Orange-red */
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="item1">HEADER</div>
+        <div class="item2">SEARCH</div>
+        <div class="item3">LEFTSIDE-BAR</div>
+        <div class="item4">MIDDLE</div>
+        <div class="item5">RIGHTSIDE-BAR</div>
+    </div>
+</body>
+</html>

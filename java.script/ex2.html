@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Example</title>
+</head>
+<body>
+    <h2>Open Console to See Output</h2>
+
+    <script>
+        //replace the group of characters
+        let n1 = "This is a Javascript Book. It is Javascript Code";
+        console.log("Repace Javascript with python:"
+             + n1.replace(/Javascript/g,"Python"));
+        console.log("RepaceAll Javascript with python:"
+             + n1.replaceAll("Javascript","Python"));
+        
+        let h;
+        console.log("Value of h:" + h);
+        let q = "Rajesh" + 100 + 200;
+        console.log("Value of q: " + q);
+        let r = 100 + 200 + "Rajesh";
+        console.log("Value of r:" + r);
+        let e = 34.00;
+        let f = 34;
+        let g = 34.234;
+        console.log("value of e: " + e); //o/p: 34
+        console.log("value of f: " + f); //o/p : 34
+        console.log("value of g: " + g); //o/p: 34.234
+        let m = 200;
+        m = m.toString();
+        console.log("Type of m:" + typeof m);
+
+        //number methods
+        let num = 123.456;
+        console.log("toFixed(2): " + num.toFixed(2));  // 123.46
+        console.log("toPrecision(4): " + num.toPrecision(4));  // 123.5
+
+        //parseInt and parseFloat
+        let s1 = "50";
+        let s2 = "50.55";
+        console.log("parseInt(s1): " + parseInt(s1));   // 50
+        console.log("parseFloat(s2): " + parseFloat(s2)); // 50.55
+
+        //NaN and isNaN()
+        let x1 = "Hello" / 2;
+        console.log("x1 value: " + x1); // NaN
+        console.log("isNaN(x1): " + isNaN(x1)); // true
+
+        //Infinity and -Infinity
+        let big = 1 / 0;
+        let small = -1 / 0;
+        console.log("Positive Infinity: " + big);
+        console.log("Negative Infinity: " + small);
+
+        //Boolean conversion
+        console.log("Boolean(0): " + Boolean(0));  // false
+        console.log("Boolean(1): " + Boolean(1));  // true
+        console.log("Boolean(''): " + Boolean("")); // false
+        console.log("Boolean('Hello'): " + Boolean("Hello")); // true
+    </script>
+</body>
+</html>
